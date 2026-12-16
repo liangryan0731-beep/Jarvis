@@ -1,0 +1,40 @@
+{
+ "voice": "bm_fable",
+ "name": "Fable",
+ "lang": "en-gb",
+ "speed": 1,
+ "version": "7747516f8a26",
+ "worker": "fable-worker.js",
+ "ort": "ort.wasm.bundle.min.js",
+ "glue": "ort-wasm-simd-threaded.js",
+ "wasm": "ort-wasm-simd-threaded.wasm",
+ "model": [
+  "kokoro-int8.part0.data.wasm",
+  "kokoro-int8.part1.data.wasm",
+  "kokoro-int8.part2.data.wasm",
+  "kokoro-int8.part3.data.wasm"
+ ],
+ "voiceFile": "bm_fable.data.wasm",
+ "sizes": {
+  "fable-worker.js": 1327983,
+  "ort.wasm.bundle.min.js": 48273,
+  "ort-wasm-simd-threaded.js": 20856,
+  "ort-wasm-simd-threaded.wasm": 11210254,
+  "bm_fable.data.wasm": 522272,
+  "kokoro-int8.part0.data.wasm": 23090350,
+  "kokoro-int8.part1.data.wasm": 23090350,
+  "kokoro-int8.part2.data.wasm": 23090350,
+  "kokoro-int8.part3.data.wasm": 23090349
+ },
+ "hashes": {
+  "fable-worker.js": "49003bdcdb05",
+  "ort.wasm.bundle.min.js": "e53392ea5f0e",
+  "ort-wasm-simd-threaded.js": "30dd851d9c00",
+  "ort-wasm-simd-threaded.wasm": "71aef04959c5",
+  "bm_fable.data.wasm": "0a6434d18f96",
+  "kokoro-int8.part0.data.wasm": "5803b740d900",
+  "kokoro-int8.part1.data.wasm": "21a3ef426571",
+  "kokoro-int8.part2.data.wasm": "5badb70251c1",
+  "kokoro-int8.part3.data.wasm": "216bbed35bb6"
+ }
+}
